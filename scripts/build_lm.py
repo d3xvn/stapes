@@ -117,7 +117,8 @@ def build(args):
             if w not in ("<s>", "</s>", "<unk>"):
                 words.append(w)
     (LM / f"{args.name}.vocab.txt").write_text("\n".join(words) + "\n", encoding="utf-8")
-    arpa.unlink()
+    if not args.keep_arpa:
+        arpa.unlink()
     print(f"{binary.name}: {binary.stat().st_size / 1e6:.1f} MB, {len(words):,} words", flush=True)
 
 
@@ -132,6 +133,7 @@ def main():
     b.add_argument("--order", type=int, default=4)
     b.add_argument("--prune", nargs="+", default=["0", "0", "1", "1"])
     b.add_argument("--vocab", type=int, default=0, help="keep only the N most frequent words")
+    b.add_argument("--keep_arpa", action="store_true", help="keep the ARPA file (scripts/export_web.py reads it)")
     args = p.parse_args()
     corpus(args) if args.cmd == "corpus" else build(args)
 

@@ -185,6 +185,15 @@ uv run transcribe.py speech.wav          # greedy, no LM
 It reads wav, flac, mp3, ogg and anything else librosa can open, resamples to 16 kHz, and cuts
 audio longer than 20 s at its quietest points. Output is the leaderboard's normalized text.
 
+**In the browser:** [d3xvn.com/stapes](https://d3xvn.com/stapes) runs the same model and beam
+search client-side in plain TypeScript, with no server. Its outputs match MLX on every test clip
+checked, and decoding the three test sets with its LM gives an average WER of 18.29 (18.30 here).
+The LM is re-packed for it by [`scripts/export_web.py`](scripts/export_web.py) into
+`weights/stapes-nl-lm.web.safetensors` (25.8 MB): a word trie with 8-bit quantized probabilities,
+the same as the KenLM binary's. [`scripts/web_reference.py`](scripts/web_reference.py) and
+[`scripts/web_lm_reference.py`](scripts/web_lm_reference.py) write the reference outputs the port
+is checked against.
+
 **Score the leaderboard sets:**
 
 ```bash
@@ -207,10 +216,11 @@ uv run python scripts/train.py --name v2 --dim 240 --ff 672 --layers 10 --time_s
   --sources mls cv voxpopuli fleurs yodas --mix cv=3,voxpopuli=2,fleurs=4 --muon_lr 0 \
   --frame_budget 60000 --max_frames 2400 --steps 33000 --warmup 2000 --eval_every 3000
 uv run python scripts/build_lm.py corpus --wiki_limit 6000000
-uv run python scripts/build_lm.py lm --name 3g_v100k_y --order 3 --vocab 100000 --prune 0 2 4
+uv run python scripts/build_lm.py lm --name 3g_v100k_y --order 3 --vocab 100000 --prune 0 2 4 --keep_arpa
 uv run python scripts/decode_lm.py logits --run v2
 uv run python scripts/decode_lm.py decode --run v2 --lm 3g_v100k_y   # tunes alpha/beta on dev
 uv run python scripts/export.py --run v2 --name stapes-nl-9m --lm 3g_v100k_y
+uv run python scripts/export_web.py --arpa data/lm/3g_v100k_y.arpa --out weights/stapes-nl-lm.web.safetensors
 ```
 
 ## Repository layout
@@ -227,7 +237,8 @@ uv run python scripts/export.py --run v2 --name stapes-nl-9m --lm 3g_v100k_y
 | `scripts/train.py` | Training loop |
 | `scripts/build_lm.py`, `scripts/decode_lm.py` | LM corpus and KenLM build; beam search tuned on dev |
 | `scripts/evaluate.py`, `scripts/score.py` | Runs every model in the table; builds the table |
-| `weights/` | stapes-nl-9m (float16) and its LM |
+| `scripts/export.py`, `scripts/export_web.py` | Release weights; the LM re-packed for the browser |
+| `weights/` | stapes-nl-9m (float16) and its LM, as a KenLM binary and for the browser |
 | `results/` | Results table, per-clip predictions, and every training run's config and log |
 
 ## Acknowledgements
