@@ -1,0 +1,7 @@
+{
+  "name": "stapes-v2",
+  "backend": "stapes",
+  "model": "runs/v2",
+  "dtype": "float32",
+  "params": 9283134
+}

@@ -1,0 +1,28 @@
+{
+  "name": "stapes-exp_rate+3g_v100k",
+  "backend": "stapes+kenlm",
+  "model": "runs/exp_rate",
+  "params": 5867943,
+  "lm": "3g_v100k",
+  "lm_mb": 23.7,
+  "model_mb_fp16": 11.7,
+  "alpha": 0.4,
+  "beta": 1.0,
+  "beam": 64,
+  "model_config": {
+    "n_mels": 80,
+    "dim": 192,
+    "layers": 10,
+    "heads": 4,
+    "ff": 512,
+    "conv_kernel": 15,
+    "stem_channels": 64,
+    "inter_layer": 5,
+    "vocab": 46,
+    "time_strides": [
+      2,
+      2
+    ],
+    "rate_bias": true
+  }
+}

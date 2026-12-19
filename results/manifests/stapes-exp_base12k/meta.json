@@ -1,0 +1,7 @@
+{
+  "name": "stapes-exp_base12k",
+  "backend": "stapes",
+  "model": "runs/exp_base12k",
+  "dtype": "float32",
+  "params": 5867310
+}

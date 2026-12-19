@@ -1,0 +1,7 @@
+{
+  "name": "stapes-exp_rate",
+  "backend": "stapes",
+  "model": "runs/exp_rate",
+  "dtype": "float32",
+  "params": 5867943
+}

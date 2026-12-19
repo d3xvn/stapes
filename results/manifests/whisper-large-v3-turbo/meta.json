@@ -1,0 +1,7 @@
+{
+  "name": "whisper-large-v3-turbo",
+  "backend": "whisper",
+  "model": "openai/whisper-large-v3-turbo",
+  "dtype": "float16",
+  "params": 808878080
+}

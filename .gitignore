@@ -1,0 +1,19 @@
+.venv/
+data/
+runs/
+queue/
+third_party/
+results/logs/
+results/*.jsonl
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local job-queue plumbing used while running the experiments.
+scripts/gpu_queue.sh
+scripts/jobs.sh
+scripts/overnight.sh
+scripts/ingest.sh
+scripts/ingest_yodas.sh
+scripts/ab_plateau.sh
+scripts/decide_next.py

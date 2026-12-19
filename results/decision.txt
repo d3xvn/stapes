@@ -1,0 +1,4 @@
+control (exp_base12k + LM) avg 34.72
+exp_fps33 avg 28.92 (gain +5.80) -> WIN
+exp_rate avg 35.30 (gain -0.58) -> no
+queued v2 with --time_strides 3 1 (LM 3g_v100k_y)

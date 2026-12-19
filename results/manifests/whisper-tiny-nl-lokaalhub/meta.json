@@ -1,0 +1,7 @@
+{
+  "name": "whisper-tiny-nl-lokaalhub",
+  "backend": "whisper",
+  "model": "LokaalHub/whisper-klein-nl",
+  "dtype": "float32",
+  "params": 57676800
+}

@@ -1,0 +1,49 @@
+[project]
+name = "stapes"
+version = "1.0.0"
+description = "A 9.3M-parameter Dutch speech recognizer trained from scratch on a MacBook"
+readme = "README.md"
+license = "MIT"
+authors = [
+    { name = "Deven Joshi", email = "deven9852@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "datasets>=5.2.0",
+    "huggingface-hub>=2.8.0",
+    "jiwer>=4.0.0",
+    "librosa>=1.0.1",
+    "mlx>=0.32.5",
+    "num2words>=0.5.14",
+    "numpy>=2",
+    "pyarrow>=26.0.1",
+    "regex>=2026.12.10",
+    "soundfile>=0.14.0",
+    "tqdm>=4.70.2",
+]
+
+[project.optional-dependencies]
+# Beam search with the word LM.
+lm = [
+    "kenlm",
+    "pyctcdecode>=0.5.0",
+]
+# The other models in the results table, and the CTC loss test against PyTorch.
+baselines = [
+    "parakeet-mlx>=0.8.2",
+    "sherpa-onnx>=2.0.4",
+    "torch>=2.16.0",
+    "transformers>=5.27.1",
+    "vosk==0.3.44",
+]
+
+[tool.uv]
+# pyctcdecode declares numpy<2 but runs fine on numpy 2.
+override-dependencies = ["numpy>=2"]
+
+[tool.uv.sources]
+kenlm = { url = "https://github.com/kpu/kenlm/archive/master.zip" }
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"

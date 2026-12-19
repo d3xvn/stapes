@@ -1,0 +1,37 @@
+{
+  "model": {
+    "n_mels": 80,
+    "dim": 240,
+    "layers": 10,
+    "heads": 4,
+    "ff": 672,
+    "conv_kernel": 15,
+    "stem_channels": 64,
+    "inter_layer": 5,
+    "vocab": 46,
+    "time_strides": [
+      3,
+      1
+    ],
+    "rate_bias": false
+  },
+  "params": 9283134,
+  "alphabet": " abcdefghijklmnopqrstuvwxyz\u00e0\u00e1\u00e2\u00e4\u00e7\u00e8\u00e9\u00ea\u00eb\u00ed\u00ef\u00ee\u00f3\u00f4\u00f6\u00fa\u00fb\u00fc",
+  "features": {
+    "sample_rate": 16000,
+    "n_fft": 512,
+    "win": 400,
+    "hop": 160,
+    "n_mels": 80,
+    "fmin": 20.0,
+    "fmax": 7600.0,
+    "log_floor": 1e-06
+  },
+  "lm": {
+    "file": "stapes-nl-lm.bin",
+    "vocab": "stapes-nl-lm.vocab.txt",
+    "alpha": 0.3,
+    "beta": 0.0,
+    "beam": 64
+  }
+}

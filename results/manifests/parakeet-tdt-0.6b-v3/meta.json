@@ -1,0 +1,7 @@
+{
+  "name": "parakeet-tdt-0.6b-v3",
+  "backend": "parakeet",
+  "model": "mlx-community/parakeet-tdt-0.6b-v3",
+  "dtype": "float32",
+  "params": null
+}

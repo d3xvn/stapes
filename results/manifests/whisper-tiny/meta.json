@@ -1,0 +1,7 @@
+{
+  "name": "whisper-tiny",
+  "backend": "whisper",
+  "model": "openai/whisper-tiny",
+  "dtype": "float32",
+  "params": 37760640
+}

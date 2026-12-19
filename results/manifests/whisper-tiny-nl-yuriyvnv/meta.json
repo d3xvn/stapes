@@ -1,0 +1,7 @@
+{
+  "name": "whisper-tiny-nl-yuriyvnv",
+  "backend": "whisper",
+  "model": "yuriyvnv/whisper-tiny-cv-fully-synthetic-nl",
+  "dtype": "float32",
+  "params": 37760640
+}

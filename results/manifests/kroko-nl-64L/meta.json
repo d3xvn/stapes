@@ -1,0 +1,7 @@
+{
+  "name": "kroko-nl-64L",
+  "backend": "kroko",
+  "model": "data/models/kroko-onnx/nl",
+  "dtype": "float32",
+  "params": 149000000
+}

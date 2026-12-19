@@ -1,0 +1,7 @@
+{
+  "name": "vosk-small-nl",
+  "backend": "vosk",
+  "model": "data/models/vosk-model-small-nl-0.22",
+  "dtype": "float32",
+  "params": null
+}

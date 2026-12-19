@@ -1,0 +1,7 @@
+{
+  "name": "stapes-exp_fps33",
+  "backend": "stapes",
+  "model": "runs/exp_fps33",
+  "dtype": "float32",
+  "params": 5867310
+}

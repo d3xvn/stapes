@@ -1,0 +1,7 @@
+{
+  "name": "stapes-ft_yodas",
+  "backend": "stapes",
+  "model": "runs/ft_yodas",
+  "dtype": "float32",
+  "params": 9283134
+}

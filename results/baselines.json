@@ -1,0 +1,646 @@
+[
+  {
+    "name": "whisper-large-v3-turbo",
+    "backend": "whisper",
+    "model": "openai/whisper-large-v3-turbo",
+    "dtype": "float16",
+    "params": 808878080,
+    "wer": {
+      "fleurs_nl": 5.01,
+      "mcv_nl": 7.07,
+      "mls_nl": 4.95
+    },
+    "avg": 5.68,
+    "rtfx": 19.2,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  },
+  {
+    "name": "parakeet-tdt-0.6b-v3",
+    "backend": "parakeet",
+    "model": "mlx-community/parakeet-tdt-0.6b-v3",
+    "dtype": "float32",
+    "params": null,
+    "wer": {
+      "fleurs_nl": 6.74,
+      "mcv_nl": 5.63,
+      "mls_nl": 11.2
+    },
+    "avg": 7.86,
+    "rtfx": 10.2,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  },
+  {
+    "name": "kroko-nl-64L",
+    "backend": "kroko",
+    "model": "data/models/kroko-onnx/nl",
+    "dtype": "float32",
+    "params": 149000000,
+    "wer": {
+      "fleurs_nl": 8.64,
+      "mcv_nl": 6.13,
+      "mls_nl": 11.29
+    },
+    "avg": 8.69,
+    "rtfx": 48.6,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  },
+  {
+    "name": "whisper-small",
+    "backend": "whisper",
+    "model": "openai/whisper-small",
+    "dtype": "float32",
+    "params": 241734912,
+    "wer": {
+      "fleurs_nl": 16.27,
+      "mcv_nl": 16.09,
+      "mls_nl": 16.44
+    },
+    "avg": 16.27,
+    "rtfx": 39.7,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  },
+  {
+    "name": "stapes-v2+3g_v100k_y",
+    "backend": "stapes+kenlm",
+    "model": "runs/v2",
+    "params": 9283134,
+    "lm": "3g_v100k_y",
+    "lm_mb": 24.9,
+    "model_mb_fp16": 18.6,
+    "alpha": 0.3,
+    "beta": 0.0,
+    "beam": 64,
+    "model_config": {
+      "n_mels": 80,
+      "dim": 240,
+      "layers": 10,
+      "heads": 4,
+      "ff": 672,
+      "conv_kernel": 15,
+      "stem_channels": 64,
+      "inter_layer": 5,
+      "vocab": 46,
+      "time_strides": [
+        3,
+        1
+      ],
+      "rate_bias": false
+    },
+    "wer": {
+      "fleurs_nl": 21.98,
+      "mcv_nl": 18.46,
+      "mls_nl": 14.46
+    },
+    "avg": 18.3,
+    "rtfx": 391.1,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  },
+  {
+    "name": "stapes-ft_yodas+3g_v100k_y",
+    "backend": "stapes+kenlm",
+    "model": "runs/ft_yodas",
+    "params": 9283134,
+    "lm": "3g_v100k_y",
+    "lm_mb": 24.9,
+    "model_mb_fp16": 18.6,
+    "alpha": 0.4,
+    "beta": 1.0,
+    "beam": 64,
+    "model_config": {
+      "n_mels": 80,
+      "dim": 240,
+      "layers": 10,
+      "heads": 4,
+      "ff": 672,
+      "conv_kernel": 15,
+      "stem_channels": 64,
+      "inter_layer": 5,
+      "vocab": 46,
+      "time_strides": [
+        2,
+        2
+      ],
+      "rate_bias": false
+    },
+    "wer": {
+      "fleurs_nl": 25.55,
+      "mcv_nl": 21.12,
+      "mls_nl": 15.06
+    },
+    "avg": 20.58,
+    "rtfx": 345.8,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  },
+  {
+    "name": "stapes-ft_yodas+3g_v100k",
+    "backend": "stapes+kenlm",
+    "model": "runs/ft_yodas",
+    "params": 9283134,
+    "lm": "3g_v100k",
+    "lm_mb": 23.7,
+    "model_mb_fp16": 18.6,
+    "alpha": 0.3,
+    "beta": 0.0,
+    "beam": 64,
+    "model_config": {
+      "n_mels": 80,
+      "dim": 240,
+      "layers": 10,
+      "heads": 4,
+      "ff": 672,
+      "conv_kernel": 15,
+      "stem_channels": 64,
+      "inter_layer": 5,
+      "vocab": 46,
+      "time_strides": [
+        2,
+        2
+      ],
+      "rate_bias": false
+    },
+    "wer": {
+      "fleurs_nl": 26.06,
+      "mcv_nl": 21.55,
+      "mls_nl": 14.91
+    },
+    "avg": 20.84,
+    "rtfx": 364.2,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  },
+  {
+    "name": "stapes-v1_9m+3g_v100k",
+    "backend": "stapes+kenlm",
+    "model": "runs/v1_9m",
+    "params": 9283134,
+    "lm": "3g_v100k",
+    "lm_mb": 23.7,
+    "model_mb_fp16": 18.6,
+    "alpha": 0.5,
+    "beta": 1.0,
+    "beam": 64,
+    "model_config": {
+      "n_mels": 80,
+      "dim": 240,
+      "layers": 10,
+      "heads": 4,
+      "ff": 672,
+      "conv_kernel": 15,
+      "stem_channels": 64,
+      "inter_layer": 5,
+      "vocab": 46
+    },
+    "wer": {
+      "fleurs_nl": 29.58,
+      "mcv_nl": 24.92,
+      "mls_nl": 15.96
+    },
+    "avg": 23.49,
+    "rtfx": 258.4,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  },
+  {
+    "name": "stapes-v1_9m+4g_v200k",
+    "backend": "stapes+kenlm",
+    "model": "runs/v1_9m",
+    "params": 9283134,
+    "lm": "4g_v200k",
+    "lm_mb": 39.9,
+    "model_mb_fp16": 18.6,
+    "alpha": 0.3,
+    "beta": 0.0,
+    "beam": 64,
+    "model_config": {
+      "n_mels": 80,
+      "dim": 240,
+      "layers": 10,
+      "heads": 4,
+      "ff": 672,
+      "conv_kernel": 15,
+      "stem_channels": 64,
+      "inter_layer": 5,
+      "vocab": 46
+    },
+    "wer": {
+      "fleurs_nl": 30.38,
+      "mcv_nl": 25.27,
+      "mls_nl": 15.35
+    },
+    "avg": 23.67,
+    "rtfx": 233.4,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  },
+  {
+    "name": "stapes-v1_9m+3g_v60k",
+    "backend": "stapes+kenlm",
+    "model": "runs/v1_9m",
+    "params": 9283134,
+    "lm": "3g_v60k",
+    "lm_mb": 12.4,
+    "model_mb_fp16": 18.6,
+    "alpha": 0.5,
+    "beta": 1.0,
+    "beam": 64,
+    "model_config": {
+      "n_mels": 80,
+      "dim": 240,
+      "layers": 10,
+      "heads": 4,
+      "ff": 672,
+      "conv_kernel": 15,
+      "stem_channels": 64,
+      "inter_layer": 5,
+      "vocab": 46
+    },
+    "wer": {
+      "fleurs_nl": 30.03,
+      "mcv_nl": 25.71,
+      "mls_nl": 16.89
+    },
+    "avg": 24.21,
+    "rtfx": 258.9,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  },
+  {
+    "name": "stapes-v2",
+    "backend": "stapes",
+    "model": "runs/v2",
+    "dtype": "float32",
+    "params": 9283134,
+    "wer": {
+      "fleurs_nl": 33.58,
+      "mcv_nl": 27.52,
+      "mls_nl": 19.06
+    },
+    "avg": 26.72,
+    "rtfx": 1380.5,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  },
+  {
+    "name": "stapes-exp_fps33+3g_v100k",
+    "backend": "stapes+kenlm",
+    "model": "runs/exp_fps33",
+    "params": 5867310,
+    "lm": "3g_v100k",
+    "lm_mb": 23.7,
+    "model_mb_fp16": 11.7,
+    "alpha": 0.3,
+    "beta": 0.0,
+    "beam": 64,
+    "model_config": {
+      "n_mels": 80,
+      "dim": 192,
+      "layers": 10,
+      "heads": 4,
+      "ff": 512,
+      "conv_kernel": 15,
+      "stem_channels": 64,
+      "inter_layer": 5,
+      "vocab": 46,
+      "time_strides": [
+        3,
+        1
+      ],
+      "rate_bias": false
+    },
+    "wer": {
+      "fleurs_nl": 36.33,
+      "mcv_nl": 30.97,
+      "mls_nl": 19.46
+    },
+    "avg": 28.92,
+    "rtfx": 245.3,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  },
+  {
+    "name": "stapes-ft_yodas",
+    "backend": "stapes",
+    "model": "runs/ft_yodas",
+    "dtype": "float32",
+    "params": 9283134,
+    "wer": {
+      "fleurs_nl": 38.38,
+      "mcv_nl": 31.15,
+      "mls_nl": 20.1
+    },
+    "avg": 29.88,
+    "rtfx": 1536.5,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  },
+  {
+    "name": "vosk-small-nl",
+    "backend": "vosk",
+    "model": "data/models/vosk-model-small-nl-0.22",
+    "dtype": "float32",
+    "params": null,
+    "wer": {
+      "fleurs_nl": 37.37,
+      "mcv_nl": 24.88,
+      "mls_nl": 27.54
+    },
+    "avg": 29.93,
+    "rtfx": 4.8,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  },
+  {
+    "name": "stapes-v1_9m",
+    "backend": "stapes",
+    "model": "runs/v1_9m",
+    "dtype": "float32",
+    "params": 9283134,
+    "wer": {
+      "fleurs_nl": 44.65,
+      "mcv_nl": 35.88,
+      "mls_nl": 21.7
+    },
+    "avg": 34.08,
+    "rtfx": 1411.7,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  },
+  {
+    "name": "whisper-base",
+    "backend": "whisper",
+    "model": "openai/whisper-base",
+    "dtype": "float32",
+    "params": 72593920,
+    "wer": {
+      "fleurs_nl": 37.51,
+      "mcv_nl": 37.13,
+      "mls_nl": 28.4
+    },
+    "avg": 34.35,
+    "rtfx": 155.8,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  },
+  {
+    "name": "stapes-exp_base12k+3g_v100k",
+    "backend": "stapes+kenlm",
+    "model": "runs/exp_base12k",
+    "params": 5867310,
+    "lm": "3g_v100k",
+    "lm_mb": 23.7,
+    "model_mb_fp16": 11.7,
+    "alpha": 0.5,
+    "beta": 1.0,
+    "beam": 64,
+    "model_config": {
+      "n_mels": 80,
+      "dim": 192,
+      "layers": 10,
+      "heads": 4,
+      "ff": 512,
+      "conv_kernel": 15,
+      "stem_channels": 64,
+      "inter_layer": 5,
+      "vocab": 46
+    },
+    "wer": {
+      "fleurs_nl": 47.23,
+      "mcv_nl": 34.65,
+      "mls_nl": 22.29
+    },
+    "avg": 34.72,
+    "rtfx": 211.8,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  },
+  {
+    "name": "stapes-exp_rate+3g_v100k",
+    "backend": "stapes+kenlm",
+    "model": "runs/exp_rate",
+    "params": 5867943,
+    "lm": "3g_v100k",
+    "lm_mb": 23.7,
+    "model_mb_fp16": 11.7,
+    "alpha": 0.4,
+    "beta": 1.0,
+    "beam": 64,
+    "model_config": {
+      "n_mels": 80,
+      "dim": 192,
+      "layers": 10,
+      "heads": 4,
+      "ff": 512,
+      "conv_kernel": 15,
+      "stem_channels": 64,
+      "inter_layer": 5,
+      "vocab": 46,
+      "time_strides": [
+        2,
+        2
+      ],
+      "rate_bias": true
+    },
+    "wer": {
+      "fleurs_nl": 47.81,
+      "mcv_nl": 35.3,
+      "mls_nl": 22.78
+    },
+    "avg": 35.3,
+    "rtfx": 201.8,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  },
+  {
+    "name": "whisper-tiny-nl-yuriyvnv",
+    "backend": "whisper",
+    "model": "yuriyvnv/whisper-tiny-cv-fully-synthetic-nl",
+    "dtype": "float32",
+    "params": 37760640,
+    "wer": {
+      "fleurs_nl": 41.74,
+      "mcv_nl": 36.13,
+      "mls_nl": 33.06
+    },
+    "avg": 36.98,
+    "rtfx": 192.6,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  },
+  {
+    "name": "whisper-tiny-nl-lokaalhub",
+    "backend": "whisper",
+    "model": "LokaalHub/whisper-klein-nl",
+    "dtype": "float32",
+    "params": 57676800,
+    "wer": {
+      "fleurs_nl": 44.85,
+      "mcv_nl": 31.59,
+      "mls_nl": 35.68
+    },
+    "avg": 37.37,
+    "rtfx": 209.7,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  },
+  {
+    "name": "stapes-v0",
+    "backend": "stapes",
+    "model": "runs/v0",
+    "dtype": "float32",
+    "params": 5867310,
+    "wer": {
+      "fleurs_nl": 54.94,
+      "mcv_nl": 40.65,
+      "mls_nl": 25.5
+    },
+    "avg": 40.36,
+    "rtfx": 2383.4,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  },
+  {
+    "name": "stapes-exp_fps33",
+    "backend": "stapes",
+    "model": "runs/exp_fps33",
+    "dtype": "float32",
+    "params": 5867310,
+    "wer": {
+      "fleurs_nl": 53.16,
+      "mcv_nl": 44.88,
+      "mls_nl": 28.34
+    },
+    "avg": 42.13,
+    "rtfx": 1347.8,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  },
+  {
+    "name": "whisper-tiny",
+    "backend": "whisper",
+    "model": "openai/whisper-tiny",
+    "dtype": "float32",
+    "params": 37760640,
+    "wer": {
+      "fleurs_nl": 52.26,
+      "mcv_nl": 54.43,
+      "mls_nl": 41.6
+    },
+    "avg": 49.43,
+    "rtfx": 288.4,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  },
+  {
+    "name": "stapes-exp_rate",
+    "backend": "stapes",
+    "model": "runs/exp_rate",
+    "dtype": "float32",
+    "params": 5867943,
+    "wer": {
+      "fleurs_nl": 65.0,
+      "mcv_nl": 50.34,
+      "mls_nl": 33.62
+    },
+    "avg": 49.65,
+    "rtfx": 1340.3,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  },
+  {
+    "name": "stapes-exp_base12k",
+    "backend": "stapes",
+    "model": "runs/exp_base12k",
+    "dtype": "float32",
+    "params": 5867310,
+    "wer": {
+      "fleurs_nl": 65.71,
+      "mcv_nl": 50.5,
+      "mls_nl": 33.1
+    },
+    "avg": 49.77,
+    "rtfx": 1584.2,
+    "clips": {
+      "fleurs_nl": 364,
+      "mcv_nl": 1699,
+      "mls_nl": 628
+    }
+  }
+]
