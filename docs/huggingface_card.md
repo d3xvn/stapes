@@ -37,6 +37,7 @@ speech.
 |---|---|
 | `stapes-nl-9m.safetensors`, `stapes-nl-9m.json` | The acoustic model in float16 (18.6 MB), with its config, alphabet and front-end settings |
 | `stapes-nl-lm.bin`, `stapes-nl-lm.vocab.txt` | 3-gram KenLM word LM (24.9 MB) and its 100K-word vocabulary, for beam search |
+| `stapes-nl-lm.web.safetensors` | The same LM re-packed for the browser demo (25.8 MB) |
 
 ## Results
 
