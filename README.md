@@ -6,6 +6,9 @@ MacBook. On the Dutch track of the [Open ASR Leaderboard](https://huggingface.co
 language model, ahead of Vosk's small Dutch model (29.9%), Whisper base (34.4%) and every
 Whisper tiny fine-tune we could find. Whisper small, at 26 times the size, averages 16.3%.
 
+**Weights: [huggingface.co/d3xvn/stapes-nl](https://huggingface.co/d3xvn/stapes-nl)**, also in
+[`weights/`](weights).
+
 The stapes is the smallest bone in the human body, and the last link between the eardrum and the
 inner ear. The `-nl` leaves room for other languages.
 
